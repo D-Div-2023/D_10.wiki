@@ -1,5 +1,7 @@
 # MENTOR
-PROF.KIRAN HUBLI
+|PROF.KIRAN HUBLI|
+|----------------|
+
 ## Team Members
 |SL.NO|Name|SRN|Mobile.No|Photo|
 |-----|----|---|---------|-----|
