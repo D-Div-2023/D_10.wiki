@@ -5,7 +5,7 @@
 ## Team Members
 |SL.NO|Name|SRN|Address|Mobile.No|Photo|
 |-----|----|---|-------|---------|-----|
-|1|SUMIT MENSHE|02FE22BEC111|3rd 2264 cross Saraswati nagar ,Ganeshpur,Belgaum |9902092765||
+|1|SUMIT MENSHE|02FE22BEC111|3rd 2264 cross Saraswati nagar,Ganeshpur,Belgaum |9902092765||
 |2|SEJAL CHAVAN|02FE22BCS118||7996205225|![Polish_20230522_200141139 (2)](https://github.com/D-Div-2023/D_10/assets/131358379/004d0461-118e-4693-bdd1-f09a3b8bf398)|
 |3|SUCHITKUMAR KHADAKABHAVI|02FE22BEC109||8971571995|![WhatsApp Image 2023-05-22 at 8 48 49 PM (1)](https://github.com/D-Div-2023/D_10/assets/131358379/df5e1162-eafe-42d9-8cae-040a2ae09ecb)|
 |4|SOURABH PAWAR|02FE22BEC105|KLE TECH Junior boys hostel|9019065461|![WhatsApp Image 2023-05-23 at 6 00 47 AM (1)](https://github.com/D-Div-2023/D_10/assets/131358379/93b98e4e-c625-4aa5-83ca-22605ef78ba3)|
